@@ -311,6 +311,9 @@ Route::middleware(['auth', 'verified', 'active_user'])->group(function () {
                 Route::get('/import', [\App\Http\Controllers\Admin\ImportController::class, 'index'])->name('import.index');
                 Route::post('/import/customers', [\App\Http\Controllers\Admin\ImportController::class, 'importCustomers'])->name('import.customers');
                 Route::post('/import/chemicals', [\App\Http\Controllers\Admin\ImportController::class, 'importChemicals'])->name('import.chemicals');
+                Route::get('/import/template/{template}', [\App\Http\Controllers\Admin\ImportController::class, 'downloadTemplate'])->name('import.template');
+                Route::post('/import/devices', [\App\Http\Controllers\Admin\ImportController::class, 'importDevices'])->name('import.devices');
+                Route::post('/import/risks', [\App\Http\Controllers\Admin\ImportController::class, 'importRisks'])->name('import.risks');
             });
         });
     });
