@@ -1,0 +1,10 @@
+{
+    "name": "kys/sales",
+    "description": "Satış ve Teklif Yönetimi Modülü",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Modules\\Sales\\": "src/"
+        }
+    }
+}
