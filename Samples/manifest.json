@@ -1,0 +1,9 @@
+{
+    "name": "Numune Yönetimi",
+    "slug": "Samples",
+    "description": "LIMS - Numune kabul, barkodlama ve lojistik süreç yönetimi.",
+    "author": "KYS Lab",
+    "version": "1.0.0",
+    "icon": "layers",
+    "enabled": true
+}
