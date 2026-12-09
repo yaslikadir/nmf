@@ -1,0 +1,9 @@
+{
+    "name": "Envanter ve Kaynak Yönetimi",
+    "slug": "Inventory",
+    "description": "Laboratuvar malzemeleri, stok hareketleri, kimyasallar ve cihaz\/kalibrasyon takibi.",
+    "author": "KYS Lab",
+    "version": "1.0.0",
+    "icon": "box",
+    "enabled": true
+}
