@@ -1,9 +1,0 @@
-{
-    "name": "kyslab/samples-module",
-    "description": "Numune Yonetimi Modulu",
-    "autoload": {
-        "psr-4": {
-            "Modules\\Samples\\": "src/"
-        }
-    }
-}
