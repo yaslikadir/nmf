@@ -1,9 +1,0 @@
-{
-    "name": "kyslab/inventory-module",
-    "description": "Envanter, Stok ve Cihaz Yonetimi Modulu",
-    "autoload": {
-        "psr-4": {
-            "Modules\\Inventory\\": "src/"
-        }
-    }
-}
