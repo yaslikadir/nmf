@@ -1,9 +1,0 @@
-{
-    "name": "Satış Yönetimi",
-    "slug": "Sales",
-    "description": "Müşteri talepleri, teklifler ve teklif şablonlarını yönetebileceğiniz kapsamlı satış modülü.",
-    "author": "KYS Lab",
-    "version": "1.0.0",
-    "icon": "trending-up",
-    "enabled": true
-}
